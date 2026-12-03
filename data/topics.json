@@ -1,23 +1,10 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-03T11:55:10.588Z",
+  "collectedAt": "2026-12-03T11:55:53.270Z",
   "disclaimer": "Automated headline collection; not a finding that Modi refused to answer.",
   "feedsSucceeded": 10,
   "feedErrors": [],
   "stories": [
-    {
-      "id": "laluprasadstoppedbjpyatra36yearsagowhatmayhaveforcedsontostrikedeal",
-      "category": "LATEST / EXAMS / EDUCATION",
-      "date": "03 DEC 2026",
-      "published": "2026-12-03T11:40:40.000Z",
-      "title": "Lalu Prasad stopped BJP yatra 36 years ago. What may have forced son to strike deal",
-      "copy": "The Indian Express reports this story. Open the source for its evidence, context and any response.",
-      "source": "The Indian Express · automatically collected headline",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORU1nNURvZ2F5b2NNaW9kdWNVQW5TWDVKUldxaTN2TzE4VG0wYUpEWXA2ZUs1QlFVZjhERDlrck01SXFQSDBKaHZLZVhPWERtYkFfVEJ6QUVXcllwazdiRXVEV3ZNYncybFFLS004M3o2WmM1b3FGcXlGYlplX21LZTFLeHR4TzJkOEJickp2VE9DR2FjbHc0MEs4cTN5TFRjZS05NlN4U2VuNkZjLXpHa1NzNk1id9IBvAFBVV95cUxPREVkRkJ6RjNUSXBObXJRR2lUWkJMUzMxYnVzV01tTEZib3M0UERGeVVrQl8zbGo0NU43dlBjOVNTeXJJTFhYbkpVdE1wVnBmQ2RUdUlrMHpORmU2YlhKWW9MQTJMc1YzdnFUd0EyM1g3Y042ZWtxTHVjZmJrRmNOUXc4SlNxVkViNlJOWWdNSnhLYVhqbW1ROVc4dTFEYkVGV1VGY2hoSV9jQW1lTWNTMnIyUFJfSDlncFNlNw?oc=5",
-      "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
-      "live": true,
-      "publisherURL": "https://indianexpress.com"
-    },
     {
       "id": "candidatesextratimerequestforneetpgrejectedcalcuttahighcourtintervenes",
       "category": "LATEST / EXAMS / EDUCATION",
@@ -56,19 +43,6 @@
       "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
       "live": true,
       "publisherURL": "https://frontline.thehindu.com"
-    },
-    {
-      "id": "howthedelimitationbillcouldtransformindianpoliticstalkingpolitics",
-      "category": "LATEST / DELIMITATION",
-      "date": "03 DEC 2026",
-      "published": "2026-12-03T11:03:54.000Z",
-      "title": "How the Delimitation Bill could transform Indian politics | Talking Politics",
-      "copy": "The Hindu reports this story. Open the source for its evidence, context and any response.",
-      "source": "The Hindu · automatically collected headline",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTFdfaTFxcXAzVkR2TnEtbGpKNkVmNzNDam50Q1FSWkNCWllhTjlVSTJHVzU2TVBvdVY4VkY2LWpjdHU2c21Ec1lBSkpweTI1cE1VeExMSHJRZWdhbEd2WWVhbkxWQy00S0RsR1F5TTBMRVBSRksydU5rZUt1cEhCcV82T1psZGxtVnVVcllfZUZicVFTdjZjR0gxQ1ZHTEd4ck5CRHV3WkNhU3NkamNTdXZybEN5blVBSTRGc1FseW0tclhTRUdycEFFa0XSAdMBQVVfeXFMT2lPOUx2WkFUYVJzWDRaTVhaQWs4V1h4U1hIRTZnZUtHckFDdUhHNFNSOTIwdV9JWnFyVHQ2cEF6RmFMMUY2c3lhdXgwRC16STRoQmdMa2ZRN1lQd0JUdGtnTnJERXN0RDdxS1lod2VVY05rUVBOLU40N0hRQUp3MURaLWhqUWpVZHM5WEFWZEdNQ3ByQjJIZXBiV3hHUmZEcjVtYlVBMkpkZ2I5U1dqWmdaRXlvUjF2UU11eG1YVTNlX3hwblpPa2FGRk41OGctWno3VQ?oc=5",
-      "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
-      "live": true,
-      "publisherURL": "https://www.thehindu.com"
     },
     {
       "id": "hamirpurloksabhaelection2024livegethamirpurloksabhaelectionresultsandcandidatelist",
@@ -136,19 +110,6 @@
       "publisherURL": "https://scroll.in"
     },
     {
-      "id": "tmcsrivalwhipswhathappenstodelimitationvoteifrebelmpsaredisqualified",
-      "category": "LATEST / PROTEST / SECURITY",
-      "date": "03 DEC 2026",
-      "published": "2026-12-03T09:30:54.000Z",
-      "title": "TMC’s rival whips: What happens to delimitation vote if rebel MPs are disqualified?",
-      "copy": "The Indian Express reports this story. Open the source for its evidence, context and any response.",
-      "source": "The Indian Express · automatically collected headline",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMzJuNHl0Z0dZbl9IWHE5enY0M1RfUlJ0aUtwQklvd0N2UU8zTms5UmU0eFlfd085ZTNjcTU0aWZCQzh4dHkwa01zcTE2ZkdVaUR1R0hkVzdpTUVRRWdPOGxvd3A4QmxZQVFkRzhjb0Z1OU5HWEZnT0FyWDR5dHpkVW9XOFFMT0hwc2VfMmw4NGFScHU3V0pwdHpSUDItUlJBallIb2ZkdFI5dzRxbWZuWnVJNGhaTF9HVW0xMDlwZG55M2tEZlVHdE9xaDJmT05N0gHXAUFVX3lxTE9oZ3hSbkN1UVNfa29rWmR0M2MwelZQVEs0cVduNWx1a2lyaFhsbENaNGtrSGFQR3RNSUV1Zm9ZVmpxVUlwcDlSUG03LTd6SFpjSXF1Y0w4UDNHd3JoWXNLb21GS1lHaDJTMWxrQk1XOTEwV2dEdTlyX3o3a0JLR0wwcHUyaTFIaUZ3SnVyUnNJeV9PWHJpWE5vX2lJbWlhMEpNWWFDMlpKZGNPN3U1SXBCM0p4cHpIZzVPQk9LUWlxVVVVb1h3OHVyLTN4ZUpGLXBCSF9xRDhz?oc=5",
-      "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
-      "live": true,
-      "publisherURL": "https://indianexpress.com"
-    },
-    {
       "id": "trafficcurbsonkeycentraldelhiroadsforpmmodisvisittobjpheadquarters",
       "category": "LATEST / DELIMITATION",
       "date": "03 DEC 2026",
@@ -160,6 +121,19 @@
       "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
       "live": true,
       "publisherURL": "https://www.thehindu.com"
+    },
+    {
+      "id": "gujaratconfidentialcongresspaints850onbjpofficewallssuratchocolatefactoryplansrebrandingafterpmmention",
+      "category": "LATEST / DELIMITATION",
+      "date": "03 DEC 2026",
+      "published": "2026-12-03T08:38:25.000Z",
+      "title": "Gujarat Confidential: Congress paints ‘850’ on BJP office walls, Surat Chocolate factory plans re-branding after PM mention",
+      "copy": "The Indian Express reports this story. Open the source for its evidence, context and any response.",
+      "source": "The Indian Express · automatically collected headline",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQ3dyd1llOW4zY2g3YzRIQ3prNHFsaFRyR0swZWt0TVFaeGE2TjlqQndtM2hyQ05GNUp6NlhzU2trNVJBTHA0YUREQlRxYzlpRHhyWDVFT0tJanh2eGdFUkV0aG5ObmZmZWxKSXlhNTBZb3RDbnJHUG55SFRkenRGbmR0Z1A1bjVxaWpQcWJMSS12ZkpGS3A2bE0xMC1lLURNZVV6ZHpQZzl5dGkzOUhlUTkzQzBIWTFhTk1JM2VoVl9jaE5yclUtalM5dHI5XzVaREgzWGUyQmlHX0xHU1JuNkhfYTFhUkt0SUtGd21paUpxWGVpeGxtMHdtVGRzbm1oeHlRQmtKdWN5Z9IBkAJBVV95cUxOd3ZZaHZodU55bUpscFJFOU5UTjBjU1JXZlZBeFlrWXVnTjdmb2tQR3htQmlITVk0VkNNUldveEZTWWU0RURxTC12UE42S2gwQk1QWl9WaEgtNmFOakxDS0tLdzhMdzJucUNINjdOdndjZ0hGNnpBQTF1Q3VSNWVyNkZsNGNxWFdnTVpNVU5CZzFoTV9jbkpwZWxqTjE3M1RYdXhHUnJRcnIxdmdvSFMtd2s2eFNRZl9VU2hkZFI5dDdkS2lUMWVvUE9UNzEzUl8tTEEwSDB1aTZYbXpielN3QTBNdEszT3BLOGY0SElsNVhINVZSODlOeFZpSnFLaXhlRUxZb0FZQjc4QWxnSW40Sg?oc=5",
+      "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
+      "live": true,
+      "publisherURL": "https://indianexpress.com"
     },
     {
       "id": "exclusiveindianlendersseekrbireliefasgoldpriceslumpstrainsborrowerssourcessay",
@@ -188,17 +162,30 @@
       "publisherURL": "https://www.thehindu.com"
     },
     {
-      "id": "howdelimitationchangedelectoralrepresentationinassamjammuandkashmir",
-      "category": "LATEST / PROTEST / SECURITY",
+      "id": "doctorsruralservicecanboostneetpgrankingsinopencategorymphighcourt",
+      "category": "LATEST / EXAMS / EDUCATION",
       "date": "03 DEC 2026",
-      "published": "2026-12-03T06:05:55.000Z",
-      "title": "How delimitation changed electoral representation in Assam, Jammu and Kashmir",
+      "published": "2026-12-03T06:17:59.000Z",
+      "title": "Doctors’ rural service can boost NEET-PG rankings in open category: MP High Court",
       "copy": "The Indian Express reports this story. Open the source for its evidence, context and any response.",
       "source": "The Indian Express · automatically collected headline",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVy1VaVktemlfY1NQMlZFeDdtdUhNM0ZDQl9DaU43eGZwbG5qcW9Ob0h5SjUyeFNYZFYtTHRfSks0S1RRcUEtY05ObjYxVzBUX0dvNDJXYVR1UjUyN3JUZ2R6TEo1aE5ib01NWjlqZ0cxX21tMHJTQ2Y2WW84aHRKNUhZazN0ZldYV3VqSmJiYWp5LXVRcXcxZkFaT1ZISW9GcEhlTXd6ZlI4SzFZYTNEbWRsNU4tY0luenlmWWhOTTNPWTF4UVk1UW9SUU9WMFRSeU9B0gHaAUFVX3lxTE8wdmNJMTA0VGFMdkhlbTdVMjJ5bXp3VU1pbkZDRjhNU0xNQW51c3VQY3RGRlI4MGYxNV9Bb05DSTJWejUzUXFZU3ZWdzRQdG1KTDkzVGZ5Q3E4LThKc0g1U1ZkNVF0V3hEdTh0VmhPOWlpRHU3Q2ZhdTFFODRueDMtRGVPMl9sWXlzdWZBZWJfU09BVDRxUUsxYUd0X3BKd1pSaGNNTTN1ckhRUHhHTzRsZHZMN09wOVhLQWtINHZ6OU1CNzJ2QjN5cnlOb2pGUXg2bUVVYUFfR0dR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVFRBWllhRGthcHZQM0ZwbGVueXprenN3azBsZHRDd1ZHTlB5U21HT3NNUEdPS1Q5LVJRd01vblYwaUhDbVBTNExfMF90V1duV1IzY001cUgwZ1FONEo4OS1MYlAtSUJQTTBWZDNCUVl2SnctSlo1a2E1LVR2cTh0cktyTW0yM25fY0NnR3ktNEJMTmVtYVp4ODkwbjlPdWVLUzdqVGdXUVluNmJ0eTBmOEVWRnVINjNkMFB5RtIBwwFBVV95cUxQM29ONl8xbmJCMzdCOUhDUU5hU3F6VzJKUEQwUEpzYk5RVmhxODBlcmExRG1lQUJvNTdCci00ZlJNZGJTMnBGUXRlVlBXMWVQM29LZmhNRUNsUGRzUFJDRWFQcXl2eGFELWltZ0FBU3I2eFpVQkp6d1F1RmNTbE5Nb0N6NUFWUXJRa01Ldm9IaEd6aG5HUTR6S3NRaGVkRVl6TDVxbmpicnh0TFQ3U0pFWFhVMnltUHk2ZEwzVy1JZlJOY2c?oc=5",
       "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
       "live": true,
       "publisherURL": "https://indianexpress.com"
+    },
+    {
+      "id": "scdeclinestorestrainsevenformeraapmpsfromvotingondelimitationbillsinrajyasabha",
+      "category": "LATEST / PROTEST / SECURITY",
+      "date": "03 DEC 2026",
+      "published": "2026-12-03T05:50:07.000Z",
+      "title": "SC declines to restrain seven former AAP MPs from voting on delimitation Bills in Rajya Sabha",
+      "copy": "The Hindu reports this story. Open the source for its evidence, context and any response.",
+      "source": "The Hindu · automatically collected headline",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSHpibmdCUEJ2Wmo0dGN5QUFKYlp1V3FSTlNsOVpTV3NwdERDSldnQldkTG80ZVItUXlfYm5lVW5ZWGlLcGt3OXYzOGJiVEJ3S2NZUHFSUU85X19yS3JodnNHUTItblgtX3dMd1J5c1Y0ZzRfbExQYW1OVVJBVGhxNVRNZVdEWVlodGJzSkpibTJ6bGlCU1hvQ05rQUo2ZzZPQWt1SC1kUHBpRzU4OEVyNlhRMkxmalpfNWhscnVydk91Q1M4WnIzMklNbjlEd3BnLWp1NXlCay14UHlSNmZEVXFCeHBtcUVUdVRNVHZzVUV3U3pNd2xMWUdHWjZnT3l3T1NV0gGKAkFVX3lxTE5FRUhhSXh6bUNTaEFTZ1hTZmRRM0VySVNXQVJ2akJFNGdwQy1XdTdDNGNnMXR5dUVXLVllWWNlYzVDMUhPeHI0Q2tKNnctTkhhajZIVXFwN3VXa2RqVTUxSm9abjktdzQ1Wi02VW1NZC1vbFZlYlhWNUhqN3had2ZaLU9CSWVlSTlGNE1WVzlIV3BCR21BYzlVMkp2Mkt1WDFaaXBTc0g3Y2NQYUxKRnptU1BUNUhtOXFmVl9RVWMwMkt3ZnNlZ1pKRGdxRExOand0UlpCOWdodjhtOHVlTHdpck5MZEZucU1xVnhSWHBZNGktbDJJcTdKeVZGV3JCN012R2xSdU5OTV9n?oc=5",
+      "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
+      "live": true,
+      "publisherURL": "https://www.thehindu.com"
     },
     {
       "id": "indiasservicesactivityhitsfivemonthhighbuthiringstallspmishows",
@@ -225,6 +212,19 @@
       "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
       "live": true,
       "publisherURL": "https://www.ndtv.com"
+    },
+    {
+      "id": "logintheindianexpress",
+      "category": "LATEST / PROTEST / SECURITY",
+      "date": "03 DEC 2026",
+      "published": "2026-12-02T23:10:01.000Z",
+      "title": "Login - The Indian Express",
+      "copy": "The Indian Express reports this story. Open the source for its evidence, context and any response.",
+      "source": "The Indian Express · automatically collected headline",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxONGVjSmNCVzRTbFNuaEVONzVBUDVaTlNsQktpSHp5QWVNY0k5MnUwbTZtUEh2TU5IM0ZIVHlBNEFfXzNkd1U3WlJVNTBQbmVHV195TGZpNGFHS2JzaVFFanhPTlBCRjJRVzUwazdrbDcyZDNQRHEtdFlpZW5QVlhUbjN6YS1TX3lQMkVvNm1KQzhVV01JQ3VzYzNLWFJOajJ4X01YT21UZFlSSlUweWQzTHh2YVlRNFVPdHpHbzZWQkNMTHVxZzZNUV9ibUNnY3hhRmp6TFJFV2dvckl4aTI1dzRucGRzTGVZSlprMmxCNDBmOWVOTlJxOThQUDNfb0VTX0V6WTdILTM1WFJoWUpJbHowdHRrcE9TTVprdGpfRUFtR0tselkwajhR?oc=5",
+      "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
+      "live": true,
+      "publisherURL": "https://indianexpress.com"
     },
     {
       "id": "aisachiefamong40detainedamidprotestagainstdelimitationsirindelhi",
@@ -279,19 +279,6 @@
       "publisherURL": "https://www.thehindu.com"
     },
     {
-      "id": "upsckeynarishaktivandanadhiniyampowersofrajyasabhaanddgpappointment",
-      "category": "LATEST / RIGHTS / PRESS",
-      "date": "02 DEC 2026",
-      "published": "2026-12-02T13:13:33.000Z",
-      "title": "UPSC Key: Nari Shakti Vandan Adhiniyam, Powers of Rajya Sabha and DGP Appointment",
-      "copy": "The Indian Express reports this story. Open the source for its evidence, context and any response.",
-      "source": "The Indian Express · automatically collected headline",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSDJnUzVGQ29ONlVpblBrd1hCTUtUeGYteFUzM2pxb3lEZzNETjJrRGhkWVFuQ284b2h1NEp4OVp6LVBMSmhXQjZROEl6Q0hjX0I1by1WUExPazFCdkdFeWtwaTRjc09aNVQ0R2VrOFcwVlJyUWZkd2ZhdlEtSjliNW1Qd0RxYWwzbzI1TjJ3M3FtWW1XdXpzMGo1TDc0M0JicnBVX1VCdGQwa0dBSHVSZHg3alhPVW1iRUFHdHVMcVhTOEhtWW5MM3ZnWEZDQzBBVDVfZ2tvZC1JRm1F0gHjAUFVX3lxTE1ZTXNZMjdfZ1pqOXBGcWNRdjBQUUlreUJYUkRFUFAzZXF6ZlFWdGNhdFFBTjhVT2VjMi1RcWZoOUVfUFktWTVfVW13eWZzeUM0MERiVzZHd180TzlXd0NQYTNrWW1LeXlUVWEtWG1FcFByT21oRW5zRHVLUF9yaWtjQ2tQMktFWmdROWE0b3kxUW93XzdJREdDSGJscVRHbW5BTnk0bms0RkFUU2VGRVk1blVhaGpMWVlsNTRQQmRiTXo5X2xjOXg5WFBxck8zWUtCMngxX0NFRFVRUXZmQVVnWnNN?oc=5",
-      "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
-      "live": true,
-      "publisherURL": "https://indianexpress.com"
-    },
-    {
       "id": "modichartspathto2029votewithsweepingelectoraloverhaulinindia",
       "category": "LATEST / CJP / YOUTH PROTESTS",
       "date": "02 DEC 2026",
@@ -312,7 +299,7 @@
       "title": "Make the maker pay: why India needs a medicine take-back law",
       "copy": "The Hindu reports this story. Open the source for its evidence, context and any response.",
       "source": "The Hindu · automatically collected headline",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV3YwMHNyVmJ4S1JyeU1mU3JIYVNvRzhjSHdnVkxHTWRUVEdqTEpTUEo4QjRIck1HRWhDSXFXQ1IzU3M0LVlXc0ZEM0RveHFpaVh5WTRiZ29HbFh6eVljRFVtcl9TVnIydFdNNkxzX2J5NHVGckE5VTBEeXFOT1BzbkNrVFN1QmY4bzFiSFFENlg1OXViWFcybjdnNmJzR3k2OWdCLWVNckRxd0lBREZhdTdDWHhxM1Q5OFZ0MNIBwwFBVV95cUxNUjhrYzU3UFBUd0JfUFFYekpyeFZDblNzblpXQnpPX211dm1KdFpDRDRDLUtESkVGZkQ1Q25WTVV4c0tyYlRjblo1RFNaNlY5cHZiYWFsZ0RRN1NlWXRuSElXUkFsQkZRNFpTa2ZaSjZtejBUX1dGR3RGTzF1RnNtc3Foandyd0N0R3lXd1FLOHRIRmdWYktXZDhucmU4NC1fOVQ1VnlKTGpqQi1MenN2M3Nna1lEMDFXZFgxdm0wY3VVcTQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUjhrYzU3UFBUd0JfUFFYekpyeFZDblNzblpXQnpPX211dm1KdFpDRDRDLUtESkVGZkQ1Q25WTVV4c0tyYlRjblo1RFNaNlY5cHZiYWFsZ0RRN1NlWXRuSElXUkFsQkZRNFpTa2ZaSjZtejBUX1dGR3RGTzF1RnNtc3Foandyd0N0R3lXd1FLOHRIRmdWYktXZDhucmU4NC1fOVQ1VnlKTGpqQi1MenN2M3Nna1lEMDFXZFgxdm0wY3VVcTTSAcMBQVVfeXFMTVI4a2M1N1BQVHdCX1BRWHpKcnhWQ25Tc25aV0J6T19tdXZtSnRaQ0Q0Qy1LREpFRmZENUNuVk1VeHNLcmJUY25aNURTWjZWOXB2YmFhbGdEUTdTZVl0bkhJV1JBbEJGUTRaU2tmWko2bXowVF9XRkd0Rk8xdUZzbXNxaGp3cndDdEd5V3dRSzh0SEZnVmJLV2Q4bnJlODQtXzlUNVZ5SkxqakItTHpzdjNzZ2tZRDAxV2RYMXZtMGN1VXE0?oc=5",
       "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
       "live": true,
       "publisherURL": "https://www.thehindu.com"
@@ -357,17 +344,17 @@
       "publisherURL": "https://indianexpress.com"
     },
     {
-      "id": "logintheindianexpress",
+      "id": "indiaslowerhousepassesbilltoexpandparliamentandreserveathirdofseatsforwomen",
       "category": "LATEST / CJP / YOUTH PROTESTS",
       "date": "02 DEC 2026",
-      "published": "2026-12-02T09:19:27.000Z",
-      "title": "Login - The Indian Express",
-      "copy": "The Indian Express reports this story. Open the source for its evidence, context and any response.",
-      "source": "The Indian Express · automatically collected headline",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQcUNPdWZjNldfV3dnMU1EQ2JDUHMxaFZ5YnY1ZWpidENpQWpiX19fSzhHbXdrR1dpUU1kbkx1d2tEMThCck1LRE1QWWd2UmNVV1ZieU5oRGNBU0ZwaXh0STcxaG5VV29XWldsMVplY0FTUVhsNm5JTWduN1E0OUhVcC16VHJhUUZCb1VETmVvR0lVNmlXSWpfRWxJaHM4U0JQYmNBb1ZQTnpjQW1VRWpYV2RnQXlteVFLd2VLVWlVUWdvTXl4U0JTM1hzQ3JVTlNISF9yVGFFTDlvS1ZrQ3pIdld3ZUplUHZvOEZhVXp5YkNscjhVTWFfVktneUFILXJyMnMwb3JIX090T0xWbEJwREN1QlZhbEJHSURWY0ZvblY?oc=5",
+      "published": "2026-12-02T03:10:00.000Z",
+      "title": "India’s lower house passes bill to expand Parliament and reserve a third of seats for women",
+      "copy": "AP News reports this story. Open the source for its evidence, context and any response.",
+      "source": "AP News · automatically collected headline",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTVhZjYydGVZcnpnYU9jeFVCOVJmcGxMbGcyLTVOY19VSVNTYUV3Q3NUNGpvZUU1alF3N0VLMEhMazlWZnZvWFhmU0ZMcjNnY2o5U2RUN0pKQmU2SnJHTWFwTnRIWDVGYmwtX09TLWNYQ0kxQU02Q3BabkpZZTFrQWZCcEE0SEpZc3gtN3djclNVQ2lHVjczQ1RUc0hkR0FtVE8wWEotZG4?oc=5",
       "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
       "live": true,
-      "publisherURL": "https://indianexpress.com"
+      "publisherURL": "https://apnews.com"
     },
     {
       "id": "howabdulbecameatropeinindiaspoliticallexiconfromaslurtoparliament",
@@ -377,7 +364,7 @@
       "title": "How ‘Abdul’ became a trope in India’s political lexicon, from a slur to Parliament",
       "copy": "The Indian Express reports this story. Open the source for its evidence, context and any response.",
       "source": "The Indian Express · automatically collected headline",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUhwS1RER25GSXRONTJrS1E3ckVpcWJxUjk0QnJVeVRvOXFRdVRLekg0VWctQnZLLXJTYVFid24wNXFoLXBLQVRzR3k0UlEwc09nZjlIczB4RWhMU21GcWFyYXBIa01tV2Q3OE51ZnNxaTlPWFNFTnlrVzFSVU1TRC1HS0xVZTY3QzZpZ3hMdFVtbWJTcUVSUUNsa2VLSkhsWWhiS0h0MU8zZ1NsSHRQd3QtWGI3X0prMC1J0gG7AUFVX3lxTFBlSHBLVERHbkZJdE41MmtLUTdyRWlxYnFSOTRCclV5VG85cVF1VEt6SDRVZy1CdkstclNhUWJ3bjA1cWgtcEtBVHNHeTRSUTBzT2dmOUhzMHhFaExTbUZxYXJhcEhrTW1XZDc4TnVmc3FpOU9YU0VOeWtXMVJVTVNELUdLTFVlNjdDNmlneEx0VW1tYlNxRVJRQ2xrZUtKSGxZaGJLSHQxTzNnU2xIdFB3dC1YYjdfSmswLUk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVHA1THdVSGt2LUxqY3hDcVlpSUd4TjVPV3k3MlRsY3BSWWlYR3lCaDhxSkdBY3hTNnM3SWFQOURxa1RzeC1NU0tqZmw2MUxUb2s3UVh6UzRmWHp5QnlUbUZRZy1Nbkp3Vm9mREZWZVdOVm9VM2ZQc0VvMUFwaTJoc294dEU2dWx3bWRBbktvQVBPRkJmaVJVZ0lmZ1hodi1ldmZQa3FGTmwyX3VxeUdpSFVIVHfSAbsBQVVfeXFMUGVIcEtUREduRkl0TjUya0tRN3JFaXFicVI5NEJyVXlUbzlxUXVUS3pINFVnLUJ2Sy1yU2FRYnduMDVxaC1wS0FUc0d5NFJRMHNPZ2Y5SHMweEVoTFNtRnFhcmFwSGtNbVdkNzhOdWZzcWk5T1hTRU55a1cxUlVNU0QtR0tMVWU2N0M2aWd4THRVbW1iU3FFUlFDbGtlS0pIbFloYktIdDFPM2dTbEh0UHd0LVhiN19KazAtSQ?oc=5",
       "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
       "live": true,
       "publisherURL": "https://indianexpress.com"
@@ -391,6 +378,19 @@
       "copy": "The Indian Express reports this story. Open the source for its evidence, context and any response.",
       "source": "The Indian Express · automatically collected headline",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlFrUnpRUTE3eXllaVRuZXJLSUdyN2Q1NWxXcXJHWU1HdWlMdFhtLWR4QlI0OVI4T2F2U2N0YW9YN3EtTEg5bVpHb0lOaEI0TW5vRDExSm55bGV3dnZBYTNubHI2SjZ0TkpQR3ZkaC0wcmc3cjRMdHYxYkdIbFB1Qk1VdnEtSld4X0RTU1NiSmdOT2h2S1RjMXFONHJQcmlUNW5QUURHTE1qc0thZzQ1eXlPTUx5YjJSUExTStIBwwFBVV95cUxOaEdGMnNHTGFtczhfbHJ3TTlRS2tWMVppZ1BkOEhvenBGaUVqd2lSZUZVZVVoUUU4TDBLRFZJTW80WFlPdzh4OC1jZGNFNjlraEVnSlRtazJXVXppU3d4V0RZczE4Tl9zeGp3SnJIWFI2V2RVbWZ1ZXplcWpGSkFVUFFxWjBPUlc4M3dwVDA5MDFmUTROSzV4bjNabVVrQjJRbHd6RFdNVkFwajd1Ykcta0ZUa201ejFrZHRMSzlEMWNWNEk?oc=5",
+      "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
+      "live": true,
+      "publisherURL": "https://indianexpress.com"
+    },
+    {
+      "id": "thestoryofhasratmohanithemanwhovotedagainstindiasconstitution",
+      "category": "LATEST / RIGHTS / PRESS",
+      "date": "26 NOV 2026",
+      "published": "2026-11-26T07:01:02.000Z",
+      "title": "The story of Hasrat Mohani: The man who voted against India’s Constitution",
+      "copy": "The Indian Express reports this story. Open the source for its evidence, context and any response.",
+      "source": "The Indian Express · automatically collected headline",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNajdJZk9FMHRzWXFaTjY4ZVZxX2VaMHlfcVhHcnd1OEc1am9aT1pOQ2dyN0o3d3lCcmo4MTRDVmdVdThIbUdpMlVYU1lwZ3pXTG1DMVlaa1FOX3ZnUVFEbEprbDNlMUVPdHNTbkRob2lEeFExeEFVcXlzYmNRaDlncmlnMUU1NGMwTVZEU0dqd2dJX28xSHU3YWs2c3dYWF9OdTBOSmp4OHJyM1F4N1BJT3V2bEXSAbsBQVVfeXFMTWFLYlFsSVNoV0F0Y1ZpbkZ5cDBqTGhEUkd3aVctOFJSNEVjT1UxOWJUU21pQ290cEplLXlJeGtqbXFQOUlyQmZURlRfWlB6LW9BNHhkNkVnV0ZNUWtmMFZLaElXZWllYzBwQjRLYU9peEZMb2l3VDRNRnA1Ti1kaFJvR2tSb2MyVndWZlotWVBBZWhqUDROUHRuY1h4UHJYaVowcWgza3o1WGZEam83LUJUZ1pSRUowV3N4QQ?oc=5",
       "note": "Automatic headline discovery, not an independently verified summary or evidence that Modi personally refused to answer. Allegations and denials remain those of the linked report. Google News may redirect to the publisher.",
       "live": true,
       "publisherURL": "https://indianexpress.com"
