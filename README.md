@@ -24,16 +24,16 @@ This delivery does not change your GitHub repository or live Render deployment.
 - **135** irregular web clusters, versus V2’s 27: **400% more**. Sagging links, variable strand weights, fuzzy bundles, debris speckles and long slack threads supplement the clusters.
 - Pointer-local clearing, bounded cursor-local source cards, and smaller brush clearing along the pointer path. The whole room never fades at once. Cards remain inside the scene.
 - Four shaded, eight-legged satirical creatures: Republic `R.`, TIMES NOW, आज तक and a lotus. These are original canvas interpretations, not exact corporate artwork. They walk on articulated legs, approach revealed stories and leave silk trails across them.
-- After three seconds at a revealed location, silk begins forming into a recognizable multi-petal lotus. The card fades as the lotus fills in, completing at seven seconds. Moving to another location reveals the next item.
+- Spiders move toward newly revealed stories faster. As soon as the first spider reaches the card, dense silk covers the news and forms the lotus in 650 milliseconds. This replaces the old three-second delay and four-second regrowth. Moving to another location reveals the next item.
 - On touch screens, tap the open room or use **Uncover a question**. Normal vertical scrolling remains available. The same button supports keyboard visitors.
 - Pause/resume motion, automatic reduced-motion support, and suspension of animation while the scene/tab is hidden. Pausing motion does not stop the clock. In reduced-motion mode news cards stay readable until replaced.
 - No news ticker. Sources remain in an expandable editorial record.
 
 ## News and accuracy
 
-`news.js` contains six historical records, with source names, dates, direct links and editorial notes. Reviewed **3 December 2026**. This is an editorial snapshot, not a live-news scraper.
+`news.js` contains fifteen public-issue pop-up records and four separate press-access context records, with source names, dates, direct links and editorial notes. Reviewed **3 December 2026**. This is an editorial snapshot, not a live-news scraper.
 
-The old GDP card was removed instead of reusing a historical estimate without its revision context. Manipur reporting is included with the date of Modi’s response. The electoral-bond figure is the total across parties, not BJP receipts. Joint question-taking events with Biden in 2023 **and Trump in 2025** are explicitly recorded.
+The old GDP card was removed instead of reusing a historical estimate without its revision context. 2026 stories take priority: the rotation shows seven recent 2026 stories, newest first, then one rotating archive item before returning to the recent stories. Current topics include delimitation, minority voter rights, voter-fraud allegations, press detentions, CJP protest restrictions, SIR and NEET/exam leaks. Archive pop-up topics are Manipur, Adani, electoral bonds, Pegasus, jobs, farmers’ MSP demands, demonetisation and the COVID death toll. Press-conference history remains in the sources section only. Manipur reporting is included with the date of Modi’s response. The electoral-bond figure is the total across parties, not BJP receipts. Joint question-taking events with Biden in 2023 **and Trump in 2025** are explicitly recorded.
 
 The project asks about **solo press conferences in India with journalist questions**. The 13 February 2025 Reuters report establishes an attributed historical finding, not a continuously verified current status. The clock measures elapsed time since the office-date convention. The website does not assert that every issue remains unaddressed or that the displayed topics prove personal responsibility. Logos and room are satirical and unaffiliated.
 
@@ -57,3 +57,7 @@ See `QA.md` and `qa/results.json`. The automated harness simulates the DOM and C
 - `qa/`: behavioural checks and results
 
 No visitor counter was added: that direction belonged to the separate Rahul Gandhi website, not this project.
+
+## Automatic headlines update
+
+This version adds an automatic RSS headline pipeline and current-year priority. See **AUTOMATION_SETUP.md** for the one-time GitHub Actions installation, operating instructions and exact validation limits. That section supersedes the earlier description of the website as a static snapshot only. The reviewed `news.js` baseline remains; `data/topics.json` contains separately labelled, automatically collected headlines. The feed does not require a paid API or personal access token.

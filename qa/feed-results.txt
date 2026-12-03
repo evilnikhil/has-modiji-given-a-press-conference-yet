@@ -1,0 +1,15 @@
+✔ RSS preserves attribution, dates and allegations without manufacturing a refusal (13.042ms)
+✔ untrusted publishers, dangerous URLs, stale and future stories are excluded (0.500042ms)
+✔ reject malformed and oversized payloads (0.727375ms)
+✔ deduplicates headlines and caps one topic while retaining diversity (0.608833ms)
+✔ failed collection preserves last successful bytes (4.64075ms)
+✔ successful collection atomically writes a dated feed (2.147667ms)
+✔ browser loader rejects unsafe entries and publishes safe attributed entries (1.855584ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 70.867667

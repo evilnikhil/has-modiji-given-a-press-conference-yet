@@ -1,0 +1,118 @@
+{
+  "method": "Node VM with simulated DOM and Canvas; no browser rendering",
+  "results": [
+    {
+      "viewport": [
+        320,
+        810
+      ],
+      "reducedMotion": false,
+      "checks": "PASS",
+      "elapsed": [
+        12,
+        6,
+        7,
+        13,
+        30,
+        0
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "reducedMotion": false,
+      "checks": "PASS",
+      "elapsed": [
+        12,
+        6,
+        7,
+        13,
+        30,
+        0
+      ]
+    },
+    {
+      "viewport": [
+        600,
+        900
+      ],
+      "reducedMotion": false,
+      "checks": "PASS",
+      "elapsed": [
+        12,
+        6,
+        7,
+        13,
+        30,
+        0
+      ]
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "reducedMotion": false,
+      "checks": "PASS",
+      "elapsed": [
+        12,
+        6,
+        7,
+        13,
+        30,
+        0
+      ]
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "reducedMotion": false,
+      "checks": "PASS",
+      "elapsed": [
+        12,
+        6,
+        7,
+        13,
+        30,
+        0
+      ]
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "reducedMotion": false,
+      "checks": "PASS",
+      "elapsed": [
+        12,
+        6,
+        7,
+        13,
+        30,
+        0
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "reducedMotion": true,
+      "checks": "PASS",
+      "elapsed": [
+        12,
+        6,
+        7,
+        13,
+        30,
+        0
+      ]
+    }
+  ],
+  "calendarBoundaryChecks": "PASS"
+}
