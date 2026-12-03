@@ -1,0 +1,37 @@
+name: Refresh pressroom topics
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/refresh-topics.mjs
+      - .github/workflows/refresh-topics.yml
+permissions:
+  contents: write
+concurrency:
+  group: pressroom-topics
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check parser and failure handling
+        run: node --test qa/feed.test.mjs
+      - name: Collect recent attributed headlines
+        run: node scripts/refresh-topics.mjs
+      - name: Commit feed only when changed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/topics.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh attributed pressroom headlines'
+            git push origin HEAD:main
+          fi
